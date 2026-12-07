@@ -393,6 +393,13 @@ export function getProject(slug: string) {
   return projects.find((p) => p.slug === slug);
 }
 
+/** Prefix for static files when the site is served from a sub-path (e.g. GitHub Pages). */
+export const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+export function coverFor(p: Project) {
+  return `${basePath}/projects/${p.slug}/1.jpg`;
+}
+
 export function imagesFor(p: Project) {
-  return Array.from({ length: p.images }, (_, i) => `/projects/${p.slug}/${i + 1}.jpg`);
+  return Array.from({ length: p.images }, (_, i) => `${basePath}/projects/${p.slug}/${i + 1}.jpg`);
 }

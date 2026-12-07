@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { projects } from "@/lib/projects";
+import { coverFor, projects } from "@/lib/projects";
 
 export default function Home() {
   return (
@@ -17,7 +17,7 @@ export default function Home() {
             <div className="aspect-[4/3] overflow-hidden bg-line/40">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src={`/projects/${p.slug}/1.jpg`}
+                src={coverFor(p)}
                 alt={p.title}
                 loading="lazy"
                 className="h-full w-full object-cover transition duration-700 ease-out group-hover:scale-[1.03]"
