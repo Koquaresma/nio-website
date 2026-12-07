@@ -2,6 +2,8 @@
 
 Personal portfolio website of Amin Nikookar (NIO): architecture, interior and furniture design.
 
+Live site: https://koquaresma.github.io/nio-website/
+
 Built with Next.js (App Router) and Tailwind CSS, so it can be imported into [v0](https://v0.app) or deployed on Vercel as is.
 
 ## Structure
